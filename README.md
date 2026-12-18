@@ -79,6 +79,18 @@ dichiarati.
 **AI applicata** — integrazione LLM via API cloud e modelli locali · RAG ·
 pipeline di embedding · ricerca semantica · Model Context Protocol
 
+
+### Linguaggi nei repository
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pieoss23&layout=compact&langs_count=10&theme=transparent&hide_border=true&locale=it"
+    alt="Percentuale dei linguaggi usati nei repository pubblici di Pieoss23"
+  >
+</p>
+
+<sub>La percentuale è calcolata sulla quantità di codice nei repository pubblici e non rappresenta il livello di competenza.</sub>
+
 ### In corso
 
 Laurea triennale in **Statistica e Big Data**, curriculum AI per le aziende.
