@@ -1,5 +1,7 @@
 <h1 align="center">Pietro Oss</h1>
 
+<p align="center"><strong>Italiano</strong> · <a href="./README.en.md">English</a></p>
+
 <p align="center">
   <strong>Sviluppatore software</strong> · Trento, Italia<br>
   Integrazioni, dati e AI applicata ai processi aziendali
